@@ -1,0 +1,55 @@
+# Python Virtual Environments
+/venv/
+.venv/
+env/
+python_env/
+
+# Python Cache & Eggs
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# IDE & OS Specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+/frontend/.streamlit/
+
+# Large Data & Datasets
+/data/
+*.csv
+*.parquet
+*.jsonl
+*.db
+*.sqlite
+
+# Specific large files seen earlier (as a fallback)
+data/raw/sgcc/data set.csv
+data/processed/clean_sgcc.csv
+
+# Model Weights & Persisted Models
+/backend/models_saved/
+*.joblib
+*.pkl
+*.h5
+*.keras
+*.model
+*.pt
+*.pth
+
+# Large Binaries and Libraries
+*.dll
+*.exe
+*.so
+*.map
+node_modules/
